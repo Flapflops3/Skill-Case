@@ -1,6 +1,6 @@
 [简体中文](README.md)　·　[日本語](README.ja.md)　·　[English](README.en.md)
 
-![Skill Case · Windows](docs/images/ja-cover.jpg)
+![Skill Case · Windows](.github/cover.png)
 
 カルーセルの動きは覚えているのに、ファイル名が出てこない。そんな時はラベルの絵と色で探して、作例を動かし、手順をコピーできます
 

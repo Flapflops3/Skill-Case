@@ -1,6 +1,6 @@
 [简体中文](README.md)　·　[日本語](README.ja.md)　·　[English](README.en.md)
 
-![Skill Case · Windows](docs/images/en-cover.jpg)
+![Skill Case · Windows](.github/cover.png)
 
 Remember how that carousel moved but forgot its filename? Find it by the cover, check the category by color and try the interaction before copying the instructions
 

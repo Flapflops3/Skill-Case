@@ -1,6 +1,6 @@
 [简体中文](README.md)　·　[日本語](README.ja.md)　·　[English](README.en.md)
 
-![Skill Case · Windows](docs/images/zh-cover.jpg)
+![Skill Case · Windows](.github/cover.png)
 
 记得轮播卡片展开的样子，却想不起 Skill 的文件名？看封面找画面，用颜色认类别。点开卡带就能试拖、看步骤、复制用法
 
