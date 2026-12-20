@@ -1,6 +1,6 @@
 [简体中文](README.md)　·　[日本語](README.ja.md)　·　[English](README.en.md)
 
-# Skill Case　/　A cartridge case for your AI workflows
+![Skill Case · Windows](docs/images/en-cover.jpg)
 
 Remember how that carousel moved but forgot its filename? Find it by the cover, check the category by color and try the interaction before copying the instructions
 
@@ -10,11 +10,12 @@ Windows 10 / 11 x64 · Installer and portable app · Unsigned · WebView2 Runtim
 
 The interface and built-in labels support Chinese, Japanese and English. The installer is in Chinese. Japanese uses English examples, handbooks and skill files
 
-![Seven skills and an open slot](docs/images/en-case.png)
 
 ## 01　Find your first cartridge
 
 Extract the entire ZIP. Run `安装技能卡带盒.exe` to install for your account or open `技能卡带盒/技能卡带盒.exe` directly. Click the top-right gear and select **English** under **语言**
+
+![Seven skills and an open slot](docs/images/en-case.png)
 
 Search by name, purpose or category. Star a card at its lower right, then use the star at the top to see only favorites. Click the card’s star again to remove it
 
