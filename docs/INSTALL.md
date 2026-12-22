@@ -1,39 +1,34 @@
-[简体中文](INSTALL.md)　·　[日本語](INSTALL.ja.md)　·　[English](INSTALL.en.md)
+# Skill Case   /   Installation and updates
 
-# Skill Case · 安装说明
+[English](INSTALL.md)   ·   [简体中文](INSTALL.zh.md)   ·   [日本語](INSTALL.ja.md)
 
-**[下载 Windows x64 安装包](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.1/Skill-Case-v1.0.1-Windows-x64.zip)**　 · 　[版本说明与校验值](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.1)
+**[Download v1.0.25 for Windows x64](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip)**   ·   [SHA-256](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip.sha256)   ·   [README](../README.md)
 
-Windows 10 / 11 x64 · 安装版与免安装版 · 未签名 · 需要 WebView2 运行时
+## Install on Windows 10 or 11 x64
 
-## 01　下载与检查
+1. Check that .NET Framework 4.8 and Microsoft Edge WebView2 Runtime are installed. Download the **Windows x64 ZIP** from the [release assets](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.25). GitHub’s source archives contain the public guides and samples
+2. This build is unsigned. Check the download with PowerShell and compare the result with the linked SHA-256 file. Stop if they differ
 
-从上方下载 Windows x64 压缩包，右键选择「全部解压」，完成后打开解压目录。先保留最外层的安装器和旁边的「技能卡带盒」文件夹
+```powershell
+Get-FileHash .\Skill-Case-v1.0.25-Windows-x64.zip -Algorithm SHA256
+```
 
-请从项目发布页获取文件。程序未签名，可在 PowerShell 中运行 `Get-FileHash .\Skill-Case-v1.0.1-Windows-x64.zip`，把结果与发布页的 SHA-256 逐位核对
+3. Extract **all** files into one folder, keeping `Setup.exe` next to `技能卡带盒`. Double-click `Setup.exe` to install for the current user
+4. Launch **技能卡带盒** from the desktop or Start menu. The first launch uses English. Select the gear and choose 中文, 日本語 or English. Open **SKL-001** to verify that its preview loads
 
-## 02　选择一种启动方式
+## Optional features
 
-**安装到当前账户**　双击最外层的 `安装技能卡带盒.exe`，无需管理员权限。安装目录为 `%LOCALAPPDATA%\Programs\SkillCase`。完成后从桌面或开始菜单打开，已有同名快捷方式会跳过
+- **Coding agent** · Copy instructions into a compatible client. For built-in learning, install the Codex CLI, sign in and confirm `codex login status` in a fresh terminal
+- **Frame extraction** · Check `ffmpeg -version` and `ffprobe -version` in the same account
+- **Automatic video review** · Requires a configured local learning environment including Python with NumPy, Pillow and pypdf, Node.js, Playwright, browser and media tools, plus the applicable learn-favorites, handbook and speech dependencies. Use a self-contained clip of 0.6–30 seconds and at most 900 frames
+- **Scheduled collections** · Requires your initialized collection history and a signed-in dedicated XhsPilot Edge profile. Keep Windows on, signed in and online. Verify that a first manual run can read the collection before relying on the schedule. The standard installer does not provision these accounts or the full automation environment
 
-**免安装**　双击 `技能卡带盒\技能卡带盒.exe`。把 DLL、ui、cards 和 editions 留在原位。要移动程序，请移动整个文件夹
+## Update or uninstall
 
-打开后能看到卡带盒和内置卡带，就可以开始使用。两种方式共用本机资料
+Finish learning jobs, close the app and back up `%LOCALAPPDATA%\Codex\learn-favorites` and your own Skill folders. Extract the new ZIP separately and run Setup. Your saved language stays in effect
 
-## 03　程序打不开时
+Pause any schedule before removing the app. Run `卸载技能卡带盒.exe` in `%LOCALAPPDATA%\Programs\SkillCase`. Personal library data remains on disk
 
-确认系统有 .NET Framework 4.8 和 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)。若提示缺少 DLL，先重新完整解压，检查是否单独移动过 EXE
+The Windows shortcuts and some system messages retain Chinese names. Japanese controls can open English handbooks
 
-仅视频导出需要额外准备 [FFmpeg](https://ffmpeg.org/download.html) 和 ffprobe。将两者所在目录加入 PATH，重新打开终端，分别运行 `ffmpeg -version` 和 `ffprobe -version` 检查，再重启卡带盒
-
-可选的 AI 学习功能需要以下任一服务。Codex 或 Claude Code 需要可从 PATH 找到且已登录的 codex.exe 或 claude.exe。DeepSeek 使用环境变量 DEEPSEEK_API_KEY。设置后重启软件。各服务独立配置，可能收费
-
-## 04　升级与卸载
-
-升级程序前先退出，备份整个 `%LOCALAPPDATA%\Codex\learn-favorites`。从开始菜单选择「卸载技能卡带盒」，或运行 `%LOCALAPPDATA%\Programs\SkillCase\卸载技能卡带盒.exe`。确认后再安装新版本。若仍提示目录存在，先检查并另存其中的文件，安装器不会覆盖已有目录
-
-卸载只移除安装器记录且未修改的文件和它创建的快捷方式。新增或改过的文件、个人技能、收藏和使用记录会保留。免安装版只需退出后移除解压出的程序文件夹
-
----
-
-[使用手册](../README.md#guide)
+![Skill Case · EN](media/en-settings.png)

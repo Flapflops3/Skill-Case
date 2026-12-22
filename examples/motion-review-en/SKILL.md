@@ -1,16 +1,13 @@
 ---
 name: motion-review-en
-description: Compare a reference and recreation frame by frame to review motion timing, paths and easing
+description: Review a motion reference and its implementation at matched times
 ---
 
 # Motion review
 
-Ask for the reference and recreation. Work locally and keep both originals intact
+Ask for the reference, the result and the intended behavior. If either clip is missing, say what remains unverified
 
-1. Record duration, resolution and frame rate for both clips. Align motion onset by timestamp and report the offset
-2. Step through onset, peak speed, overshoot, rebound and rest. Mark absent events as absent and missing footage as unverified
-3. Compare position, size, opacity and occlusion at matching times. Normalize coordinates to the canvas and distinguish estimates from measurements
-4. Return a timestamped table, the first divergent frame and one concrete adjustment. Repeat the check after the change
-
-Do not approve an entire motion from two similar stills. If either clip is inaccessible, identify the missing evidence
-
+1. Align the first visible change in each clip and note the offset and frame rate
+2. Compare start, midpoint, peak and settled state at matched elapsed times. Measure the gap, moving edge and caption opacity where visible
+3. Report one row per checkpoint with time, observed target, observed result and difference. Mark estimates and flag missing frames
+4. Suggest one correction for the largest discrepancy and repeat the same checks after the change

@@ -1,39 +1,34 @@
-[简体中文](INSTALL.md)　·　[日本語](INSTALL.ja.md)　·　[English](INSTALL.en.md)
+# Skill Case   /   インストールと更新
 
-# Skill Case · インストールガイド
+[English](INSTALL.md)   ·   [简体中文](INSTALL.zh.md)   ·   [日本語](INSTALL.ja.md)
 
-**[Windows x64 版をダウンロード](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.1/Skill-Case-v1.0.1-Windows-x64.zip)**　 · 　[更新情報と検証用ハッシュ](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.1)
+**[Windows x64 版 v1.0.25 を入手](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip)**   ·   [SHA-256](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip.sha256)   ·   [README](../README.ja.md)
 
-Windows 10 / 11 x64 · インストーラーとポータブル版を同梱 · 署名なし · WebView2 ランタイムが必要
+## Windows 10 / 11 x64 にインストール
 
-## 01　ダウンロードと確認
+1. .NET Framework 4.8 と Microsoft Edge WebView2 Runtime を確認します。[リリース](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.25)から Windows-x64 の ZIP をダウンロードします。GitHub の Source code には公開ガイドと試用データが入っています
+2. このインストーラーは署名されていません。ダウンロード先で PowerShell を開き、次の値と上記の SHA-256 ファイルを比較します。一致しない場合は中止してください
 
-上のリンクから Windows x64 版の ZIP をダウンロードし、右クリックで「すべて展開」を選びます。展開先のインストーラーと「技能卡带盒」フォルダーは同じ場所に置きます
+```powershell
+Get-FileHash .\Skill-Case-v1.0.25-Windows-x64.zip -Algorithm SHA256
+```
 
-プログラムに署名はありません。公式のリリースページから入手し、PowerShell で `Get-FileHash .\Skill-Case-v1.0.1-Windows-x64.zip` を実行して、表示された SHA-256 と公開値を照合できます
+3. ZIP を**すべて展開**し、`技能卡带盒` フォルダーと同じ場所にある `Setup.exe` を実行します。現在のユーザー用にインストールされます
+4. デスクトップまたはスタートメニューから「技能卡带盒」を開きます。初回は英語です。右上の歯車で中文、日本語、English を選べます。**SKL-001** を開いて作例が表示されることを確認します
 
-## 02　起動方法を選ぶ
+## 必要に応じて準備するもの
 
-**現在のユーザーにインストール**　最上位の `安装技能卡带盒.exe` を実行します。管理者権限は不要です。保存先は `%LOCALAPPDATA%\Programs\SkillCase` です。デスクトップかスタートメニューから開けます。同名のショートカットは上書きしません
+- **コーディングエージェント** · 指示文は対応するクライアントに貼り付けられます。アプリからの学習には Codex CLI をインストールしてログインし、新しい端末で `codex login status` を確認します
+- **フレーム抽出** · 同じアカウントで `ffmpeg -version` と `ffprobe -version` を確認します
+- **動画の自動検証** · Python と NumPy、Pillow、pypdf、Node.js、Playwright、ブラウザー、メディア処理ツールに加え、対応する learn-favorites、手順書、音声処理の環境が必要です。0.6～30 秒、900 フレーム以内の完結した動画を選びます
+- **定期学習** · 初期化済みの履歴と、ログイン済みの XhsPilot 専用 Edge セッションが必要です。PC の電源、サインイン、ネット接続を維持します。まず「今すぐ学習」で読み取りを確認してください。標準インストーラーはログインや自動処理環境のすべてを設定するものではありません
 
-**ポータブル版**　`技能卡带盒\技能卡带盒.exe` を開きます。DLL、ui、cards、editions を含むフォルダーごと移動してください
+## 更新とアンインストール
 
-ケースと内蔵カードが表示されれば準備完了です。どちらの方法でも同じローカルデータを使います
+学習処理の終了後にアプリを閉じ、`%LOCALAPPDATA%\Codex\learn-favorites` と自分のスキルフォルダーをバックアップします。新版を別の場所に展開し Setup を実行します。言語設定は引き継がれます
 
-## 03　起動できないとき
+削除する前に予約を一時停止します。`%LOCALAPPDATA%\Programs\SkillCase` にある `卸载技能卡带盒.exe` を実行します。個人用ライブラリは残ります
 
-.NET Framework 4.8 と [Microsoft Edge WebView2 ランタイム](https://developer.microsoft.com/microsoft-edge/webview2/) を確認してください。DLL が見つからない場合は ZIP 全体を展開し直し、EXE の場所を確認します
+Windows のショートカットや一部のシステム表示は中国語です。日本語の画面から英語の手順書が開く場合があります
 
-動画の書き出しに限り [FFmpeg](https://ffmpeg.org/download.html) と ffprobe が必要です。両方の実行ファイルがあるフォルダーを PATH に追加し、新しい端末で `ffmpeg -version` と `ffprobe -version` を確認してからアプリを再起動します
-
-AI 連携は任意です。Codex または Claude Code は PATH 上の codex.exe または claude.exe とログインが必要です。DeepSeek は環境変数 DEEPSEEK_API_KEY を設定してください。変更後に再起動します。各サービスの料金が適用される場合があります
-
-## 04　更新とアンインストール
-
-アプリの更新前に終了し、`%LOCALAPPDATA%\Codex\learn-favorites` 全体をバックアップします。スタートメニューの「卸载技能卡带盒」または `%LOCALAPPDATA%\Programs\SkillCase\卸载技能卡带盒.exe` を実行し、確認後に新版を導入します。既存のフォルダーは上書きされないので、残ったファイルは確認して別の場所に保存してください
-
-削除対象はインストーラーが記録した未変更のファイルと作成したショートカットです。追加・変更したファイル、スキル、お気に入り、使用履歴は残ります。ポータブル版は終了後に展開したアプリのフォルダーを削除します
-
----
-
-[ユーザーマニュアル](../README.ja.md#guide)
+![Skill Case · JA](media/ja-settings.png)

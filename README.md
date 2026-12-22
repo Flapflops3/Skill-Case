@@ -1,127 +1,84 @@
-[简体中文](README.md)　·　[日本語](README.ja.md)　·　[English](README.en.md)
+# Skill Case
 
-![Skill Case · Windows](.github/cover.png)
+[English](README.md)   ·   [简体中文](README.zh.md)   ·   [日本語](README.ja.md)
 
-记得轮播卡片展开的样子，却想不起 Skill 的文件名？看封面找画面，用颜色认类别。点开卡带就能试拖、看步骤、复制用法
+**Find the effect you remember, even when you forget its name**
 
-**[下载 Windows x64 安装包](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.1/Skill-Case-v1.0.1-Windows-x64.zip)**　 · 　[版本说明与校验值](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.1)
+Skill Case turns Skills, Agents and Tools into illustrated cartridges on your Windows desktop. Pick a color, recognize the artwork and open the card to see what it does
 
-[安装说明](docs/INSTALL.md)　·　[使用手册](#guide)　·　[学习与合并](#learn)
+**[Download v1.0.25 for Windows x64](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip)**   ·   **[Try in your browser](https://flapflops3.github.io/Skill-Case/?lang=en)**   ·   [Installation and updates](docs/INSTALL.md)
 
-<a name="guide" id="guide"></a>
+[![Skill Case · Windows · 1.0.25](docs/media/en-case.png)](https://flapflops3.github.io/Skill-Case/?lang=en)
 
-# 使用手册
+## Try your first cartridge
 
-从右上角的 **＋** 开始。有现成的 SKILL.md 就直接导入，只有教程或笔记就选 **学习素材**。卡带盒会保存可复用的方法和检查步骤，模型权重保持不变
+1. Open the desktop shortcut **技能卡带盒** and pick **SKL-001 · Carousel Width Handoff** in the top left
+2. Press the red **Run example** button. Drag the posters left and stop halfway. Poster 04 gives up exactly the width that poster 05 gains, keeping the gap between them steady
+3. Open the **book** to study how the effect works. Use **Copy prompt** to take the instructions to your coding agent
 
-## 01　打开盒子，找到第一张卡
+![Opening SKL-001, scrubbing the carousel in both directions and opening the handbook](docs/media/en-play.gif)
 
-点右上角齿轮，在「语言」中选择中文、日本語或 English
+### Use it in a real project
 
-界面和内置标签支持中、日、英三语。日文界面的内置作例、手册和技能文件使用英文
+Drag the cartridge from the case into a Codex chat that accepts files. Check that the Markdown attachment appeared, add your request and send it
 
-![七张技能卡和一个空槽](docs/images/zh-case.png)
+> Apply this interaction to the product gallery in my project. Keep gaps at 4 px, crop images without stretching them and test dragging in reverse on a narrow screen
 
-点放大镜按名称、用途或分类查找。点卡带下方右侧的星星收藏，再点右上角的星星只看收藏。再点卡带下的星星即可取消
+If the composer rejects files, paste **Copy prompt** instead. Hold **Ctrl** while dragging for text or **Shift** for the original file or package. Review the contents before sharing. A drag alone never increments **USE**. Completed work needs a usage report from a compatible integration
 
-| 按分类找卡 | 只看收藏 |
-|:---:|:---:|
-| ![按分类找卡](docs/images/zh-search.png) | ![只看收藏](docs/images/zh-favorites.png) |
+![SKL-001 controls and instructions](docs/media/en-card.png)
 
-## 02　试一试轮播卡片
+## Find it again
 
-打开 **SKL-001**，按播放键，拖到两张卡等宽时停下，再反向拖回。留意两张卡之间的缝隙，宽度交接时它应该保持不变
+- Click the **star under a cartridge** to save it. Click the **toolbar star** to filter the case. Click again to see everything
+- Search by title or choose a category. Blue marks motion and gold marks design in the starter library. Open the lower-left counter for activity and saved items
+- Use the three upper-left buttons to switch cases. **Skill** stores reusable methods, **Agent** shows configured assistants and **Tool** runs utilities. An empty Agent case is normal on a fresh setup
+- Open **Tool** and pick **TOL-001** to extract frames from a local video. You will need FFmpeg and ffprobe
 
-| 示例与操作步骤 | 折页手册 |
-|:---:|:---:|
-| ![示例与操作步骤](docs/images/zh-card.png) | ![折页手册](docs/images/zh-book.png) |
+![Browsing the library, search, import, learning and tools](docs/media/en-tour.gif)
 
-点书本翻阅手册，点复制键把操作方法交给编程助手。也可以拖入支持拖放的输入框，检查接收的内容，再补上任务并发送
+## Add a Skill from GitHub
 
-> 把这个交互用在我的作品集首页。保持图片比例和卡片间距，支持反向拖动和键盘切换，完成后检查窄屏
-
-## 03　从 GitHub 导入新卡
-
-复制下面的「动效逐帧核验」链接，点右上角 **+**，粘贴后点「检查」，确认内容和分类再导入。也可以选择本地 Markdown 文件或 ZIP
+Try this small [motion review checklist](https://github.com/Flapflops3/Skill-Case/tree/main/examples/motion-review-en). Copy the folder URL below
 
 ```text
-https://github.com/Flapflops3/Skill-Case/blob/main/examples/motion-review-zh/SKILL.md
+https://github.com/Flapflops3/Skill-Case/tree/main/examples/motion-review-en
 ```
 
-![检查公开 GitHub 链接](docs/images/zh-import.png)
+1. Click **+**, paste the URL and select **Check**
+2. Read the instructions, inspect the files and check the category. Choose **Add to case** and search for `motion-review-en`
+3. For local material, choose **Folder** or a ZIP to keep assets, scripts and references together. Selecting a single Markdown file brings in just that file
 
-GitHub 导入只读取公开的 SKILL.md 文本，不安装依赖或执行脚本。每批最多 24 份，单份不超过 256 KB，合计不超过 4 MB
+![Review and add with a public folder URL](docs/media/en-import.png)
 
-外部指令需要人工复核。程序检查部分风险指令，并在可用时调用 Windows AMSI 扫描正文。命中风险时拦截整批。检测可能误报或漏报，首次复制或拖出外部导入卡前请通读原文，确认来源和权限
+Right-click a supported card and choose **Merge** to select a second version and review the draft. Back up anything you need before confirming permanent deletion
 
-<a name="learn" id="learn"></a>
+## Turn a reference into a reusable Skill
 
-## 04　用助手生成卡带
+The eight starter Skills work offline. Learning uses your signed-in Codex CLI and its quota. Check the [extra requirements](docs/INSTALL.md) before submitting a video or scheduling a collection
 
-1. 选 **＋**，点 **学习素材**。选择 Codex、Claude Code 或 DeepSeek。填学习目标，例如「Excel 按订单号去重」
-2. 粘贴一篇完整教程，或粘贴支持的公开 HTTPS 网址并点 **读取正文**。只看到索引、登录页或简介时，改贴完整原文
-3. 检查正文、移除隐私信息，再点 **生成草稿**。正文和目标会交给所选服务，可能计费。一次最多 12000 个字符
-4. 核对操作步骤、示例和预期结果，再点 **确认入库**。退回修改可以重新生成。入库只代表你认可草稿，实测还要记录软件版本、输入、预期和实际结果
+### Learn now
 
-| 学习记录 · 每格一张卡 | 填写学习目标 |
-|:---:|:---:|
-| ![学习记录 · 每格一张卡](docs/images/zh-activity.png) | ![填写学习目标](docs/images/zh-learn.png) |
+Click the **graduation cap** and select **Learn now**. Enter your own file path, a public link or a topic. Replace the sample path in the picture. Write what should be reproduced and how to check it, tick **Manual** for a handbook and click **Start learning**
 
-网页读取仅支持部分公开页面，包括小红书、哔哩哔哩、GitHub 和微软文档。无法使用浏览器登录状态，也不会自动播放视频。需要登录的收藏夹或原片，请用 **视频与每日续学** 生成指令并在有访问权限的助手中完成
+![Learn now with a local video and a comparison request](docs/media/en-learn.png)
 
-**视频查重**　选择本机文件，只比对指纹，视频不会上传。可匹配本机收藏库已核验的原文件，以及本版查重后确认入库的文件。换名仍可匹配，重新编码后可能不同。正文按空白归一化查重，单篇链接还会核对支持的平台作品编号
+Open **Learn** again to read **Reply** and inspect pending cards in **Review**. Compare the original and the result at the start, middle and end. Confirm only when the result meets your goal. The configured automatic video workflow can add a card after its checks pass. Failed checks retain progress for review
 
-**合并两份**　分别粘贴两种做法，合计最多 11800 字。检查共同目标、方法差异和各自的适用条件，审核后另存一张新卡，原卡保留
+### Keep a collection up to date
 
-### 原片和每日续学
+For a configured Xiaohongshu reader, open your own profile’s **Favorites** tab and copy the note collection URL. Select **Schedule learning**, paste it, keep **Manual** checked, choose a frequency and local time, then click **Submit plan**
 
-从「学习素材」打开「视频与每日续学」。先用「准备环境」检查工具，再用「学习收藏」指定素材和目标。以下是一个视频核验示例
+> Prioritize motion and design. Skip lifestyle posts. Check new items first, then continue unfinished ones. Compare the result with the original before adding a card
 
-> 逐帧看这段轮播，测量两张卡交接时的宽度、间距和松手回弹。换素材复现，生成同时间轴的对照 GIF，标出第一处偏差。核验通过后把方法和验收步骤写进含 name、description 的 SKILL.md
+![Scheduling a collection](docs/media/en-plan.png)
 
-复制指令，检查隐私后连同有权使用的素材发给 Codex。核对结果后用 **+** 导入。卡带盒负责为原片生成学习指令，原片分析需在可访问素材的助手中完成。每天续学还要在 Codex 确认定时任务与访问权限
+Verify the next run in Windows Task Scheduler under `SkillCase-XhsDaily`. Use the pause option in the frequency menu to stop future runs. Other sources depend on what your agent confirms in its reply. A submitted request alone does not guarantee a schedule
 
-### 收藏夹战法
+**Yellow** means processing, **green** means normal operation and **red** means a runtime error. Check the reply for login requests and items awaiting review, even when the light is green
 
-从一条能完整查看的视频开始。把收藏夹链接、标签页或本地文件夹交给 Codex 前，先去掉账号、登录凭据和无关的私人内容
+## Before sharing material
 
-1. **先学一条**　从上面的示例开始。让 Codex 看完整段、核听音轨，记下关键帧、触发动作和视觉反馈。无法查看原片时标记受阻，保留续学位置
-2. **对照核验**　换素材独立复现。把原作与复现左右并排、对齐时间轴，检查起点、转折和结束帧。改完第一处偏差再复查，保留对照 GIF、示例和手册
-3. **入库试用**　核验后点 **+** 导入 `SKILL.md`，用卡名搜索，打开卡带，复制到一个新任务试用。其他附件单独保留。卡带已由本机工具写入时先刷新查找，避免重复导入
-4. **每天接着学**　在「每天续学」里写下来源、优先级和时间，把指令发给 Codex。在 Codex 里检查定时任务是否启用、下次运行时间和读取权限
+Local MD and TXT inputs can be sent in full to Codex. Remove credentials and private information first. Imported material retains its original language. This public repository distributes the closed-source Windows app, guides and sample Skills
 
-> 每天检查新增收藏，也从上次停下的时间点或图页继续学旧收藏。先按作品去重，优先动效视频，再学设计和美术，跳过生活类。分别记录已登记、受阻、已核验和已入库的条目，告诉我下次从哪里继续
-
-## 05　三种盒子，各放什么
-
-**Skill · 7**　保存做法和验收标准。蓝色是动效，金色是设计，卡面插画用来区分同类方法
-
-**Agent · 1**　分配角色、划分文件范围、指定谁整合验收。协作卡提供分工方法，实际执行需要支持多智能体的助手
-
-| Agent 分工卡 | Tool 工具盒 |
-|:---:|:---:|
-| ![Agent 分工卡](docs/images/zh-agent.png) | ![Tool 工具盒](docs/images/zh-tool.png) |
-
-**Tool · 1**　打开 **TOL-001**，选视频、起止秒数、逐帧或采样，再选 PNG 或 JPG 导出。每次导出新建一个文件夹，停止后保留已写出的帧。仅成功导出才计数
-
-![视频逐帧提取](docs/images/zh-extract.png)
-
-## 06　盒子与本机数据
-
-卡带没有当前语言的专用标签时，先显示原名排版预览。可以保留，或复制 GPT 指令，检查卡名后交给 Codex。软件不会自动发送卡名
-
-设置即时生效。每页可放 6、8、15 或 28 张卡，三种盒子共用一种外壳颜色，内槽可分别调整
-
-![外壳、卡槽与语言](docs/images/zh-settings.png)
-
-右键删除后，可在设置的「已删除」中恢复或永久删除。永久删除会清除对应收藏和计数，并删除导入副本。请先备份
-
-### 本机资料放在哪里
-
-在文件资源管理器地址栏粘贴 `%LOCALAPPDATA%\Codex\learn-favorites`。卡带盒和收藏夹学习工具共用这份本机资料，换项目后也能接着学。`case` 保存卡带盒数据，`skills` 和 `skills-en` 存放本地技能包。学习工具还会用到 `library.sqlite3`、`methods`、`media` 和 `review`。备份时先退出程序，复制整个目录
-
----
-
-此仓库提供应用下载、指南和导入示例。应用源码未公开。示例画面来自内置交互演示，未附私人收藏和原视频
-
-[简体中文](README.md)　·　[日本語](README.ja.md)　·　[English](README.en.md)
+[Release and checksum](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.25) · [Report a problem](https://github.com/Flapflops3/Skill-Case/issues)
