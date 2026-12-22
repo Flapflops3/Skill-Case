@@ -6,9 +6,9 @@
 
 Skill Case は、Windows 上のスキル、エージェント、ツールを 3 つのケースに整理します。色で種類を絞り、ラベルの絵を目印にカードを開いて使い方を確認できます
 
-**[Windows x64 版 v1.0.25 を入手](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip)**   ·   **[ブラウザーで試す](https://flapflops3.github.io/Skill-Case/?lang=ja)**   ·   [インストールと更新](docs/INSTALL.ja.md)
+**[Windows x64 版 v1.0.26 を入手](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.26/Skill-Case-v1.0.26-Windows-x64.zip)**   ·   **[ブラウザーで試す](https://flapflops3.github.io/Skill-Case/?lang=ja)**   ·   [インストールと更新](docs/INSTALL.ja.md)
 
-[![Skill Case · Windows · 1.0.25](docs/media/ja-case.png)](https://flapflops3.github.io/Skill-Case/?lang=ja)
+[![Skill Case · Windows · 1.0.26](docs/media/ja-case.png)](https://flapflops3.github.io/Skill-Case/?lang=ja)
 
 ## 最初の 1 枚を試す
 
@@ -17,6 +17,10 @@ Skill Case は、Windows 上のスキル、エージェント、ツールを 3 �
 3. 本のボタンで手順書を開くと、幅の計算方法が分かります。自分のプロジェクトに使うには「指示文をコピー」を選びます
 
 ![カードを開き、左右に動かして手順書を確認](docs/media/ja-play.gif)
+
+歯車から日本語を選ぶと、同梱 8 枚の作例、全 16 ページの手順書、印刷用 PDF が日本語に切り替わります
+
+![Paperfold · SKL-001](docs/media/ja-book.png)
 
 ### プロジェクトに取り入れる
 
@@ -81,4 +85,4 @@ Windows のタスク スケジューラで `SkillCase-XhsDaily` の次回実行�
 
 MD と TXT は全文が Codex に送られる場合があります。認証情報や個人情報を取り除いてください。取り込んだ本文は原文のままです。このリポジトリではクローズドソースの Windows アプリ、ガイド、試用スキルを配布しています
 
-[リリースとチェックサム](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.25) · [不具合を報告](https://github.com/Flapflops3/Skill-Case/issues)
+[リリースとチェックサム](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.26) · [不具合を報告](https://github.com/Flapflops3/Skill-Case/issues)

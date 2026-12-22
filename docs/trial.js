@@ -1,4 +1,4 @@
-﻿const $=id=>document.getElementById(id)
+const $=id=>document.getElementById(id)
 const lang=new URLSearchParams(location.search).get('lang'),l=['zh','ja'].includes(lang)?lang:'en'
 const t=(en,zh,ja)=>({en,zh,ja})[l]
 document.documentElement.lang=t('en','zh-Hans','ja')
@@ -46,9 +46,11 @@ $('copy').onclick=async()=>{
  try{await navigator.clipboard.writeText(labels.prompt);$('status').textContent=t('Copied','已复制','コピーしました')}
  catch{const r=document.createRange();r.selectNodeContents($('prompt'));getSelection().removeAllRanges();getSelection().addRange(r);$('status').textContent=t('Copy the selected text','请复制所选文字','選択した文をコピーしてください')}
 }
+if(l!=='en')view.style.backgroundImage='url(media/handoff-'+l+'.webp)'
 const pages=[
  ['case',t('Find','找卡','探す'),t('Choose SKL-001 at the top left. Use the star below it to save it, then the star in the toolbar to see only your favorites','左上角第一张是 SKL-001。点卡带下方的星标收藏，点工具栏的星标只看收藏','左上の SKL-001 を選びます。カード下の星でお気に入りに登録し、上部の星で絞り込めます')],
  ['card',t('Use','使用','使う'),t('Press the red play button to try the interaction. Use Copy prompt to take the instructions into your coding agent and add a task','红色播放键打开交互演示。点复制提示词，粘贴到编程助手，再补充具体任务','赤い再生ボタンで動きを確認できます。指示文をコピーし、コーディングエージェントに貼り付けて依頼を追記します')],
+ ['book',t('Handbook','手册','手順書'),t('Click the book on a starter card. Pick a chapter or drag to turn the page. The PDF button opens the same 16 pages for printing','点内置卡带的书本键，选章节或拖动翻页。PDF 键打开同一份 16 页打印版','同梱カードの本のボタンを押し、章を選ぶか、ドラッグしてページをめくります。PDF ボタンで同じ 16 ページを印刷できます')],
  ['import',t('Import','导入','取り込み'),t('Click + and check a public GitHub folder, or choose a local folder with SKILL.md. Read the instructions and file list before confirming','点加号，粘贴公开 GitHub 目录链接并检查，或选择包含 SKILL.md 的本机文件夹。核对指令和文件再确认','＋を押して公開 GitHub フォルダーの URL を確認するか、SKILL.md のあるフォルダーを選びます。指示とファイルを確認して登録します')],
  ['learn',t('Learn','学习','学習'),t('Use the graduation cap to send a source and goal to your configured Codex. Choose Manual for a handbook and inspect the result in Learn','点学士帽，填写素材和目标，勾选翻阅手册后交给已配置的 Codex。回到学习窗口检查结果','学帽ボタンで素材と目的を入力し、マニュアルを選んで設定済みの Codex に送ります。学習画面で結果を確認します')],
  ['plan',t('Schedule','计划','予約'),t('Set a collection URL, frequency and local time. Check the next run after submission. Automated collection processing needs extra setup','填写收藏夹网址、频率和本地时间。提交后核对下次运行时间。自动处理收藏需要额外配置','コレクションの URL、頻度、現地時間を指定し、送信後に次回の実行時刻を確認します。自動処理には追加の設定が必要です')],

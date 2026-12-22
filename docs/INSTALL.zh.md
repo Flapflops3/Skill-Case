@@ -2,15 +2,15 @@
 
 [English](INSTALL.md)   ·   [简体中文](INSTALL.zh.md)   ·   [日本語](INSTALL.ja.md)
 
-**[下载 Windows x64 版 v1.0.25](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip)**   ·   [SHA-256](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip.sha256)   ·   [README](../README.zh.md)
+**[下载 Windows x64 版 v1.0.26](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.26/Skill-Case-v1.0.26-Windows-x64.zip)**   ·   [SHA-256](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.26/Skill-Case-v1.0.26-Windows-x64.zip.sha256)   ·   [README](../README.zh.md)
 
 ## 安装到 Windows 10 或 11 x64
 
-1. 检查 .NET Framework 4.8 和 Microsoft Edge WebView2 Runtime。到[发布页](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.25)下载文件名带 Windows-x64 的 ZIP。GitHub 自动生成的 Source code 压缩包里是公开说明和试用资料
+1. 检查 .NET Framework 4.8 和 Microsoft Edge WebView2 Runtime。到[发布页](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.26)下载文件名带 Windows-x64 的 ZIP。GitHub 自动生成的 Source code 压缩包里是公开说明和试用资料
 2. 当前安装程序未签名。可在下载目录用 PowerShell 计算校验值，与上方 SHA-256 文件对照。不一致时先停止安装
 
 ```powershell
-Get-FileHash .\Skill-Case-v1.0.25-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Skill-Case-v1.0.26-Windows-x64.zip -Algorithm SHA256
 ```
 
 3. **完整解压**到同一目录，让 `Setup.exe` 和「技能卡带盒」文件夹保持同级，双击 `Setup.exe` 安装到当前账户
@@ -29,6 +29,6 @@ Get-FileHash .\Skill-Case-v1.0.25-Windows-x64.zip -Algorithm SHA256
 
 卸载前先暂停计划，在 `%LOCALAPPDATA%\Programs\SkillCase` 运行 `卸载技能卡带盒.exe`。个人库数据会保留
 
-切换语言后 Windows 快捷方式和部分系统信息仍可能显示中文，日文界面的部分手册使用英文
+Windows 快捷方式沿用原有中文文件名。八张内置卡带都提供中日英三语的 16 页手册与 PDF，外部导入文件保留原文
 
 ![Skill Case · ZH](media/zh-settings.png)

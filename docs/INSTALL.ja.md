@@ -2,15 +2,15 @@
 
 [English](INSTALL.md)   ·   [简体中文](INSTALL.zh.md)   ·   [日本語](INSTALL.ja.md)
 
-**[Windows x64 版 v1.0.25 を入手](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip)**   ·   [SHA-256](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip.sha256)   ·   [README](../README.ja.md)
+**[Windows x64 版 v1.0.26 を入手](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.26/Skill-Case-v1.0.26-Windows-x64.zip)**   ·   [SHA-256](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.26/Skill-Case-v1.0.26-Windows-x64.zip.sha256)   ·   [README](../README.ja.md)
 
 ## Windows 10 / 11 x64 にインストール
 
-1. .NET Framework 4.8 と Microsoft Edge WebView2 Runtime を確認します。[リリース](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.25)から Windows-x64 の ZIP をダウンロードします。GitHub の Source code には公開ガイドと試用データが入っています
+1. .NET Framework 4.8 と Microsoft Edge WebView2 Runtime を確認します。[リリース](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.26)から Windows-x64 の ZIP をダウンロードします。GitHub の Source code には公開ガイドと試用データが入っています
 2. このインストーラーは署名されていません。ダウンロード先で PowerShell を開き、次の値と上記の SHA-256 ファイルを比較します。一致しない場合は中止してください
 
 ```powershell
-Get-FileHash .\Skill-Case-v1.0.25-Windows-x64.zip -Algorithm SHA256
+Get-FileHash .\Skill-Case-v1.0.26-Windows-x64.zip -Algorithm SHA256
 ```
 
 3. ZIP を**すべて展開**し、`技能卡带盒` フォルダーと同じ場所にある `Setup.exe` を実行します。現在のユーザー用にインストールされます
@@ -29,6 +29,6 @@ Get-FileHash .\Skill-Case-v1.0.25-Windows-x64.zip -Algorithm SHA256
 
 削除する前に予約を一時停止します。`%LOCALAPPDATA%\Programs\SkillCase` にある `卸载技能卡带盒.exe` を実行します。個人用ライブラリは残ります
 
-Windows のショートカットや一部のシステム表示は中国語です。日本語の画面から英語の手順書が開く場合があります
+Windows のショートカット名は中国語のままです。同梱 8 枚の手順書と印刷用 PDF はすべて日本語、中国語、英語に対応しています。取り込んだ資料は原文のままです
 
 ![Skill Case · JA](media/ja-settings.png)

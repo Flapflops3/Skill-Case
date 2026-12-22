@@ -6,9 +6,9 @@
 
 Skill Case 把 Windows 上的 Skill、Agent 和 Tool 分进三个盒子。按颜色认分类，看插画找卡带，打开就能查看用法
 
-**[下载 Windows x64 版 v1.0.25](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip)**   ·   **[在线试用](https://flapflops3.github.io/Skill-Case/?lang=zh)**   ·   [安装与更新](docs/INSTALL.zh.md)
+**[下载 Windows x64 版 v1.0.26](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.26/Skill-Case-v1.0.26-Windows-x64.zip)**   ·   **[在线试用](https://flapflops3.github.io/Skill-Case/?lang=zh)**   ·   [安装与更新](docs/INSTALL.zh.md)
 
-[![Skill Case · Windows · 1.0.25](docs/media/zh-case.png)](https://flapflops3.github.io/Skill-Case/?lang=zh)
+[![Skill Case · Windows · 1.0.26](docs/media/zh-case.png)](https://flapflops3.github.io/Skill-Case/?lang=zh)
 
 ## 先玩一张卡
 
@@ -17,6 +17,10 @@ Skill Case 把 Windows 上的 Skill、Agent 和 Tool 分进三个盒子。按颜
 3. 点书本翻阅手册，了解怎么计算宽度。想用到项目里，就点「复制提示词」
 
 ![从卡带盒打开轮播，来回拖动并查看手册](docs/media/zh-play.gif)
+
+点齿轮切换语言。八张内置卡带都配有三语交互演示、16 页折页手册和打印版 PDF
+
+![Paperfold · SKL-001](docs/media/zh-book.png)
 
 ### 把效果用到项目里
 
@@ -81,4 +85,4 @@ https://github.com/Flapflops3/Skill-Case/tree/main/examples/motion-review-zh
 
 本机 MD 和 TXT 可能全文发给 Codex，请先去掉密钥和个人信息。导入的正文保留原语言。此仓库提供闭源 Windows 软件的安装包、指南和试用 Skill
 
-[发布记录与校验值](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.25) · [反馈问题](https://github.com/Flapflops3/Skill-Case/issues)
+[发布记录与校验值](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.26) · [反馈问题](https://github.com/Flapflops3/Skill-Case/issues)

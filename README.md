@@ -6,9 +6,9 @@
 
 Skill Case turns Skills, Agents and Tools into illustrated cartridges on your Windows desktop. Pick a color, recognize the artwork and open the card to see what it does
 
-**[Download v1.0.25 for Windows x64](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.25/Skill-Case-v1.0.25-Windows-x64.zip)**   ·   **[Try in your browser](https://flapflops3.github.io/Skill-Case/?lang=en)**   ·   [Installation and updates](docs/INSTALL.md)
+**[Download v1.0.26 for Windows x64](https://github.com/Flapflops3/Skill-Case/releases/download/v1.0.26/Skill-Case-v1.0.26-Windows-x64.zip)**   ·   **[Try in your browser](https://flapflops3.github.io/Skill-Case/?lang=en)**   ·   [Installation and updates](docs/INSTALL.md)
 
-[![Skill Case · Windows · 1.0.25](docs/media/en-case.png)](https://flapflops3.github.io/Skill-Case/?lang=en)
+[![Skill Case · Windows · 1.0.26](docs/media/en-case.png)](https://flapflops3.github.io/Skill-Case/?lang=en)
 
 ## Try your first cartridge
 
@@ -17,6 +17,10 @@ Skill Case turns Skills, Agents and Tools into illustrated cartridges on your Wi
 3. Open the **book** to study how the effect works. Use **Copy prompt** to take the instructions to your coding agent
 
 ![Opening SKL-001, scrubbing the carousel in both directions and opening the handbook](docs/media/en-play.gif)
+
+Open the gear to switch languages. Each of the eight starter cards includes a localized interactive example, a 16-page handbook and a printable PDF
+
+![Paperfold · SKL-001](docs/media/en-book.png)
 
 ### Use it in a real project
 
@@ -81,4 +85,4 @@ Verify the next run in Windows Task Scheduler under `SkillCase-XhsDaily`. Use th
 
 Local MD and TXT inputs can be sent in full to Codex. Remove credentials and private information first. Imported material retains its original language. This public repository distributes the closed-source Windows app, guides and sample Skills
 
-[Release and checksum](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.25) · [Report a problem](https://github.com/Flapflops3/Skill-Case/issues)
+[Release and checksum](https://github.com/Flapflops3/Skill-Case/releases/tag/v1.0.26) · [Report a problem](https://github.com/Flapflops3/Skill-Case/issues)
